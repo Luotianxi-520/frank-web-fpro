@@ -292,6 +292,62 @@ body.menu-open {
         font-size: 1rem;
     }
 }
+/*Showcase 尺寸与遮罩*/
+.showcase {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: calc(100vh - var(--navbar-height));
+    min-height: 480px;
+    overflow: hidden;
+    color: #eeeeee;
+    font-family: var(--font-heading);
+}
+
+.showcase-mask {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    background-position: center top;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.showcase-mask::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: #999999;
+    opacity: 0.2;
+}
+
+.showcase-content {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    padding: 2rem;
+    text-align: center;
+}
+/*再加一层径向暗角*/
+.showcase::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background: radial-gradient(
+        ellipse at center,
+        rgba(0, 0, 0, 0.2) 0%,
+        rgba(0, 0, 0, 0) 62%
+    );
+    pointer-events: none;
+}
 
 
 

@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,13 +8,13 @@
     <link rel="icon" href="assets/github.png" type="image/png">
     <link rel="stylesheet" href="css/styles.css">
 </head>
-    <body id="top" data-page="contact">
+
+<body id="top" data-page="contact">
     <header class="site-header">
         <nav class="navbar">
             <div class="navbar-start">
                 <a class="navbar-brand" href="index.html">
-                    <img class="navbar-logo" src="assets/avatar-placeholder.svg"
-                         alt="" width="38" height="38">
+                    <img class="navbar-logo" src="assets/avatar-placeholder.svg" alt="" width="38" height="38">
                     <span class="navbar-title">Yekindar</span>
                 </a>
             </div>
@@ -46,45 +47,102 @@
         </nav>
     </header>
 
-   <main>
-    <section class="page-showcase">
-        <div class="page-showcase-mask"
-             style="background-image: url('assets/page-header-placeholder.svg');"></div>
-        <div class="page-showcase-content">
-            <p class="page-showcase-kicker">ABOUT</p>
-            <h1 id="page-title">关于我</h1>
-            <p>背景、兴趣、学习历程与未来目标</p>
-        </div>
-    </section>
-
-    <div class="container container-narrow page-content">
-        <section class="card content-card">
-            <h2>待填写</h2>
-            <p>05 章会把这里换成真实内容.</p>
+    <main id="main">
+        <section class="page-showcase">
+            <div class="page-showcase-mask" style="background-image: url('assets/page-header-placeholder.svg');"></div>
+            <div class="page-showcase-content">
+                <p class="page-showcase-kicker">CONTACT</p>
+                <h1 id="page-title">联系我</h1>
+                <p>欢迎交流课程项目、学习方法和实习机会</p>
+            </div>
         </section>
-    </div>
-</main>
+
+        <div class="container container-narrow page-content">
+            <section class="card content-card">
+                <h2 id="contact-title">联系方式</h2>
+                <p>下面都是占位信息.正式提交时换成你愿意公开的联系方式;不要写家庭住址、身份证号或个人电话.</p>
+                <ul class="contact-list">
+                    <li>
+                        <span class="contact-label">Email</span>
+                        <a href="mailto:you@example.com">you@example.com(占位)</a>
+                    </li>
+                    <li>
+                        <span class="contact-label">GitHub</span>
+                        <a href="#">github.com/your-username(占位)</a>
+                    </li>
+                    <li>
+                        <span class="contact-label">所在地</span>
+                        <span>你的城市(占位)</span>
+                    </li>
+                    <li>
+                        <span class="contact-label">可联系时间</span>
+                        <span>工作日 18:00 后(占位)</span>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="card content-card">
+                <h2 id="form-title">给我留言</h2>
+                <p class="demo-note">演示表单:本页不会发送任何数据.提交只会触发 JavaScript 校验,并在页面上显示结果.</p>
+
+                <form id="contact-form" class="contact-form" novalidate>
+                    <div class="form-field">
+                        <label for="name">姓名 <span class="required">*</span></label>
+                        <input type="text" id="name" name="name" autocomplete="name" required>
+                        <span class="field-error" id="name-error"></span>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="email">邮箱 <span class="required">*</span></label>
+                        <input type="email" id="email" name="email" inputmode="email" autocomplete="email" required>
+                        <span class="field-error" id="email-error"></span>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="message">留言 <span class="required">*</span></label>
+                        <textarea id="message" name="message" rows="6" required
+                            placeholder="至少写 10 个字符(占位提示)"></textarea>
+                        <span class="field-error" id="message-error"></span>
+                    </div>
+
+                    <p class="form-status" id="form-status"></p>
+
+                    <div class="form-actions">
+                        <button class="button-primary" type="submit">提交(演示)</button>
+                        <button class="button-secondary" type="reset">重置</button>
+                    </div>
+                </form>
+            </section>
+        </div>
+    </main>
+
 
 
     <aside class="home-sidebar">
         <section class="card profile-card">
-            <img class="profile-avatar" src="assets/avatar-placeholder.svg"
-                 alt="" width="128" height="128">
+            <img class="profile-avatar" src="assets/avatar-placeholder.svg" alt="" width="128" height="128">
             <h2 class="profile-name">Yekindar</h2>
             <p class="profile-bio">网络工程专业学生 · Web 开发学习中</p>
             <dl class="profile-stats">
-                <div><dt>项目</dt><dd>6</dd></div>
-                <div><dt>页面</dt><dd>5</dd></div>
-                <div><dt>交互</dt><dd>4</dd></div>
+                <div>
+                    <dt>项目</dt>
+                    <dd>6</dd>
+                </div>
+                <div>
+                    <dt>页面</dt>
+                    <dd>5</dd>
+                </div>
+                <div>
+                    <dt>交互</dt>
+                    <dd>4</dd>
+                </div>
             </dl>
             <div class="social-links">
                 <a class="social-link" href="#" title="GitHub(占位)">
-                    <img class="social-icon" src="assets/github.png"
-                         alt="" width="22" height="22">
+                    <img class="social-icon" src="assets/github.png" alt="" width="22" height="22">
                 </a>
                 <a class="social-link" href="mailto:you@example.com" title="邮件(占位)">
-                    <img class="social-icon" src="assets/github.png"
-                         alt="" width="22" height="22">
+                    <img class="social-icon" src="assets/github.png" alt="" width="22" height="22">
                 </a>
             </div>
         </section>
@@ -99,7 +157,7 @@
             </ul>
         </nav>
     </aside>
-</div>
+    </div>
 
 
     <footer class="site-footer">
@@ -111,4 +169,5 @@
 
     <script src="js/script.js" defer></script>
 </body>
+
 </html>

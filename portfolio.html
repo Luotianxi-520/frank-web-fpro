@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,13 +8,13 @@
     <link rel="icon" href="assets/github.png" type="image/png">
     <link rel="stylesheet" href="css/styles.css">
 </head>
-    <body id="top" data-page="portfolio">
+
+<body id="top" data-page="portfolio">
     <header class="site-header">
         <nav class="navbar">
             <div class="navbar-start">
                 <a class="navbar-brand" href="index.html">
-                    <img class="navbar-logo" src="assets/avatar-placeholder.svg"
-                         alt="" width="38" height="38">
+                    <img class="navbar-logo" src="assets/avatar-placeholder.svg" alt="" width="38" height="38">
                     <span class="navbar-title">Yekindar</span>
                 </a>
             </div>
@@ -46,45 +47,101 @@
         </nav>
     </header>
 
-   <main>
-    <section class="page-showcase">
-        <div class="page-showcase-mask"
-             style="background-image: url('assets/page-header-placeholder.svg');"></div>
-        <div class="page-showcase-content">
-            <p class="page-showcase-kicker">ABOUT</p>
-            <h1 id="page-title">关于我</h1>
-            <p>背景、兴趣、学习历程与未来目标</p>
-        </div>
-    </section>
-
-    <div class="container container-narrow page-content">
-        <section class="card content-card">
-            <h2>待填写</h2>
-            <p>05 章会把这里换成真实内容.</p>
+    <main id="main">
+        <section class="page-showcase">
+            <div class="page-showcase-mask" style="background-image: url('assets/page-header-placeholder.svg');"></div>
+            <div class="page-showcase-content">
+                <p class="page-showcase-kicker">PORTFOLIO</p>
+                <h1 id="page-title">作品集</h1>
+                <p>课程练习与个人项目,包含用途、技术与我的贡献</p>
+            </div>
         </section>
-    </div>
-</main>
+
+        <div class="container container-narrow page-content">
+            <section class="card content-card">
+                <h2 id="projects-title">项目列表</h2>
+                <p class="lead">下面的项目数据写在 JavaScript 数组里,由脚本创建元素后插入页面;筛选按钮通过 <code>data-filter</code> 控制显示范围.</p>
+
+                <div class="filter-bar">
+                    <button class="filter-button is-active" type="button" data-filter="all">全部</button>
+                    <button class="filter-button" type="button" data-filter="course">课程练习</button>
+                    <button class="filter-button" type="button" data-filter="personal">个人项目</button>
+                </div>
+                <p class="result-count" id="result-count">显示 6 个项目</p>
+
+                <!-- 临时静态卡:06 章删除,改为 JS 渲染 -->
+                <div id="project-list" class="work-list">
+                    <article class="work-card" id="project-1">
+                        <figure class="work-figure">
+                            <img src="assets/project-1-placeholder.svg" alt="项目一截图占位" width="1200" height="800">
+                            <figcaption>项目一截图占位(提交时替换为真实截图)</figcaption>
+                        </figure>
+                        <div class="work-body">
+                            <div class="work-heading">
+                                <h3>游戏主题页</h3>
+                                <span class="work-badge">课程练习</span>
+                            </div>
+                            <dl class="work-meta">
+                                <div>
+                                    <dt>用途</dt>
+                                    <dd>用一页介绍喜欢的游戏,练习多图排版.</dd>
+                                </div>
+                                <div>
+                                    <dt>技术</dt>
+                                    <dd>HTML5 / CSS3 / Flexbox</dd>
+                                </div>
+                                <div>
+                                    <dt>我的贡献</dt>
+                                    <dd>独立完成页面结构、样式与移动端适配.</dd>
+                                </div>
+                            </dl>
+                            <div class="work-actions">
+                                <button class="work-toggle" type="button">查看详情</button>
+                            </div>
+                            <div class="work-details" id="project-1-details" hidden>
+                                <h4>项目细节</h4>
+                                <ul class="detail-list">
+                                    <li>用 flex-wrap 完成多图排版,窄屏自动换行.</li>
+                                    <li>视频与音频都使用原生 controls,并检查资源路径.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+                <noscript>
+                    <p>项目列表由 JavaScript 渲染,请启用 JavaScript 后查看.</p>
+                </noscript>
+            </section>
+        </div>
+    </main>
+
 
 
     <aside class="home-sidebar">
         <section class="card profile-card">
-            <img class="profile-avatar" src="assets/avatar-placeholder.svg"
-                 alt="" width="128" height="128">
+            <img class="profile-avatar" src="assets/avatar-placeholder.svg" alt="" width="128" height="128">
             <h2 class="profile-name">Yekindar</h2>
             <p class="profile-bio">网络工程专业学生 · Web 开发学习中</p>
             <dl class="profile-stats">
-                <div><dt>项目</dt><dd>6</dd></div>
-                <div><dt>页面</dt><dd>5</dd></div>
-                <div><dt>交互</dt><dd>4</dd></div>
+                <div>
+                    <dt>项目</dt>
+                    <dd>6</dd>
+                </div>
+                <div>
+                    <dt>页面</dt>
+                    <dd>5</dd>
+                </div>
+                <div>
+                    <dt>交互</dt>
+                    <dd>4</dd>
+                </div>
             </dl>
             <div class="social-links">
                 <a class="social-link" href="#" title="GitHub(占位)">
-                    <img class="social-icon" src="assets/github.png"
-                         alt="" width="22" height="22">
+                    <img class="social-icon" src="assets/github.png" alt="" width="22" height="22">
                 </a>
                 <a class="social-link" href="mailto:you@example.com" title="邮件(占位)">
-                    <img class="social-icon" src="assets/github.png"
-                         alt="" width="22" height="22">
+                    <img class="social-icon" src="assets/github.png" alt="" width="22" height="22">
                 </a>
             </div>
         </section>
@@ -99,7 +156,7 @@
             </ul>
         </nav>
     </aside>
-</div>
+    </div>
 
 
     <footer class="site-footer">
@@ -111,4 +168,5 @@
 
     <script src="js/script.js" defer></script>
 </body>
+
 </html>

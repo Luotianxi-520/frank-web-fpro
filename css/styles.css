@@ -876,6 +876,567 @@ body.menu-open {
         width: calc(25% - 16px);
     }
 }
+/*内页css*/
+.page-showcase {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 300px;
+    overflow: hidden;
+    color: #eeeeee;
+    font-family: var(--font-heading);
+    text-align: center;
+}
+
+.page-showcase-mask {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.page-showcase-mask::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: #999999;
+    opacity: 0.35;
+}
+
+.page-showcase-content {
+    position: relative;
+    z-index: 2;
+    padding: 2rem;
+}
+
+.page-showcase-kicker {
+    margin: 0;
+    color: rgba(255, 255, 255, 0.8);
+    font-family: var(--font-mono);
+    font-size: 0.8rem;
+    letter-spacing: 0.2em;
+}
+
+.page-showcase h1 {
+    margin: 0.25rem 0;
+    color: #ffffff;
+    font-size: 2rem;
+    text-shadow: 0 1px 10px rgba(0, 0, 0, 0.35);
+}
+
+.page-showcase p {
+    margin: 0;
+    color: rgba(255, 255, 255, 0.92);
+    text-shadow: 0 1px 8px rgba(0, 0, 0, 0.35);
+}
+/*时间线*/
+.timeline {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.timeline-item {
+    position: relative;
+    margin-left: 0.4rem;
+    padding: 0 0 1.5rem 1.75rem;
+    border-left: 2px solid var(--border);
+}
+
+.timeline-item:last-child {
+    padding-bottom: 0;
+    border-left-color: transparent;
+}
+
+.timeline-item::before {
+    content: "";
+    position: absolute;
+    top: 0.45rem;
+    left: -6px;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: var(--theme-color);
+    box-shadow: 0 0 0 3px var(--card-bg);
+}
+
+.timeline-date {
+    display: inline-block;
+    color: var(--text-muted);
+    font-family: var(--font-mono);
+    font-size: 0.8rem;
+}
+
+.timeline-item h3 {
+    margin: 0.2rem 0 0.35rem;
+}
+
+.timeline-item p {
+    margin: 0;
+}
+/*skill css*/
+.skills-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    margin-top: 1rem;
+}
+
+.skill-group h3 {
+    margin: 0 0 0.5rem;
+    color: var(--theme-color);
+    font-family: var(--font-body);
+    font-size: 1rem;
+}
+
+.skill-items {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.skill-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0.7rem 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.skill-item:last-child {
+    border-bottom: 0;
+}
+
+.skill-name {
+    display: block;
+    font-weight: 500;
+}
+
+.skill-note {
+    display: block;
+    color: var(--text-muted);
+    font-size: 0.85rem;
+}
+
+.skill-evidence {
+    flex: 0 0 auto;
+    font-size: 0.85rem;
+}
+/*portfolio css*/
+.filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin: 1rem 0 0.75rem;
+}
+
+.filter-button {
+    padding: 0.4rem 1rem;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    background-color: var(--card-bg);
+    color: var(--text-muted);
+    font: inherit;
+    font-size: 0.875rem;
+    cursor: pointer;
+    transition: background-color 0.2s ease, border-color 0.2s ease,
+        color 0.2s ease;
+}
+
+.filter-button:hover {
+    border-color: var(--theme-color);
+    color: var(--theme-color);
+}
+
+.filter-button.is-active {
+    border-color: var(--theme-color);
+    background-color: var(--theme-color);
+    color: #ffffff;
+}
+
+.result-count {
+    margin: 0 0 1rem;
+    color: var(--text-muted);
+    font-size: 0.85rem;
+}
+
+.work-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+.work-card {
+    display: flex;
+    gap: 1.25rem;
+    padding: 1rem;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-card);
+    background-color: var(--canvas);
+    scroll-margin-top: calc(var(--navbar-height) + 1rem);
+}
+
+.work-figure {
+    flex: 0 0 260px;
+    margin: 0;
+}
+
+.work-figure img {
+    width: 100%;
+    border-radius: 6px;
+}
+
+.work-figure figcaption {
+    margin-top: 0.4rem;
+    color: var(--text-muted);
+    font-size: 0.75rem;
+    text-align: center;
+}
+
+.work-body {
+    flex: 1;
+    min-width: 0;
+}
+
+.work-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+}
+
+.work-heading h3 {
+    margin: 0;
+    font-size: 1.2rem;
+}
+
+.work-badge {
+    flex: 0 0 auto;
+    padding: 0.15rem 0.6rem;
+    border-radius: 999px;
+    background-color: var(--theme-color);
+    color: #ffffff;
+    font-size: 0.75rem;
+}
+
+.work-meta {
+    margin: 0.75rem 0;
+}
+
+.work-meta > div {
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 0.35rem;
+}
+
+.work-meta dt {
+    flex: 0 0 4.5em;
+    color: var(--text-muted);
+    font-size: 0.85rem;
+}
+
+.work-meta dd {
+    margin: 0;
+    font-size: 0.9rem;
+}
+
+.tag-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.tag-list li {
+    padding: 0.1rem 0.5rem;
+    border: 1px solid var(--border);
+    border-radius: 0.25em;
+    background-color: var(--card-bg);
+    font-size: 0.75rem;
+}
+
+.work-link {
+    display: inline-block;
+    margin-top: 0.75rem;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.work-link:hover {
+    text-decoration: underline;
+}
+
+.work-note {
+    margin: 0.75rem 0 0;
+    color: var(--text-muted);
+    font-size: 0.85rem;
+}
+
+.work-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-top: 0.75rem;
+}
+
+.work-toggle {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.35rem 0.9rem;
+    border: 1px solid var(--theme-color-light);
+    border-radius: 999px;
+    background-color: transparent;
+    color: var(--theme-color-light);
+    font: inherit;
+    font-size: 0.82rem;
+    cursor: pointer;
+    transition: background-color 0.2s ease, border-color 0.2s ease,
+        color 0.2s ease;
+}
+
+.work-toggle::after {
+    content: "▾";
+    display: inline-block;
+    margin-left: 0.35rem;
+    transition: transform 0.2s ease;
+}
+
+.work-toggle.is-open::after {
+    transform: rotate(180deg);
+}
+
+.work-toggle:hover {
+    border-color: var(--theme-color);
+    background-color: var(--theme-color);
+    color: #ffffff;
+}
+
+.work-details {
+    margin-top: 0.75rem;
+    padding-top: 0.75rem;
+    border-top: 1px dashed var(--border);
+}
+
+.work-details[hidden] {
+    display: none;
+}
+
+.work-details h4 {
+    margin: 0 0 0.35rem;
+    color: var(--text-color);
+    font-family: var(--font-body);
+    font-size: 0.9rem;
+}
+
+.detail-list {
+    margin: 0;
+    padding-left: 1.1rem;
+    color: var(--text-muted);
+    font-size: 0.88rem;
+}
+
+.detail-list li + li {
+    margin-top: 0.25rem;
+}
+/*表单css*/
+.contact-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.contact-list li {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0.7rem 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.contact-list li:last-child {
+    border-bottom: 0;
+}
+
+.contact-label {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+}
+
+.demo-note {
+    padding: 0.75rem 1rem;
+    border-left: 4px solid #faad14;
+    border-radius: 4px;
+    background-color: rgba(250, 173, 20, 0.1);
+    color: var(--text-color);
+    font-size: 0.9rem;
+}
+
+.contact-form {
+    margin-top: 1rem;
+}
+
+.form-field {
+    margin-bottom: 1.1rem;
+}
+
+.form-field label {
+    display: block;
+    margin-bottom: 0.35rem;
+    font-size: 0.95rem;
+    font-weight: 500;
+}
+
+.required {
+    color: #ff7875;
+}
+
+.form-field input,
+.form-field textarea {
+    width: 100%;
+    padding: 0.65rem 0.8rem;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    background-color: var(--input-bg);
+    color: var(--text-color);
+    font: inherit;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-field textarea {
+    resize: vertical;
+}
+
+.form-field input::placeholder,
+.form-field textarea::placeholder {
+    color: var(--text-soft);
+}
+
+.form-field input:focus,
+.form-field textarea:focus {
+    border-color: var(--theme-color);
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(9, 109, 217, 0.15);
+}
+
+.form-field input.is-invalid,
+.form-field textarea.is-invalid {
+    border-color: #ff7875;
+    box-shadow: 0 0 0 3px rgba(255, 120, 117, 0.15);
+}
+
+.field-error {
+    display: block;
+    min-height: 1.2em;
+    margin-top: 0.3rem;
+    color: #ff7875;
+    font-size: 0.82rem;
+}
+
+.form-status {
+    min-height: 1.4em;
+    margin: 0.5rem 0 1rem;
+    font-size: 0.9rem;
+}
+
+.form-status.is-success {
+    color: #95de64;
+}
+
+.form-status.is-error {
+    color: #ff7875;
+}
+
+.form-actions {
+    display: flex;
+    gap: 0.75rem;
+}
+
+.button-primary,
+.button-secondary {
+    padding: 0.6rem 1.4rem;
+    border-radius: 6px;
+    font: inherit;
+    cursor: pointer;
+    transition: background-color 0.2s ease, border-color 0.2s ease,
+        color 0.2s ease;
+}
+
+.button-primary {
+    border: 1px solid var(--theme-color);
+    background-color: var(--theme-color);
+    color: #ffffff;
+}
+
+.button-primary:hover {
+    border-color: var(--theme-color-dark);
+    background-color: var(--theme-color-dark);
+    color: #ffffff;
+}
+
+.button-secondary {
+    border: 1px solid var(--border);
+    background-color: transparent;
+    color: var(--text-color);
+}
+
+.button-secondary:hover {
+    border-color: var(--theme-color);
+    color: var(--theme-color);
+}
+/*内页响应式*/
+@media (max-width: 719px) {
+    .page-showcase {
+        height: 240px;
+    }
+
+    .page-showcase h1 {
+        font-size: 1.6rem;
+    }
+
+    .page-showcase p {
+        font-size: 0.95rem;
+    }
+
+    .container-narrow {
+        padding-right: 1rem;
+        padding-left: 1rem;
+    }
+
+    .work-card {
+        flex-direction: column;
+    }
+
+    .work-figure {
+        flex-basis: auto;
+    }
+}
+
+@media (max-width: 419px) {
+    .contact-list li {
+        flex-direction: column;
+        gap: 0.15rem;
+    }
+
+    .form-actions {
+        flex-direction: column;
+    }
+
+    .button-primary,
+    .button-secondary {
+        width: 100%;
+    }
+}
+
+
 
 
 

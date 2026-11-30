@@ -34,8 +34,6 @@
 /*点击锚点,平滑滚到目标,目标顶部自动往下挪,避开导航栏*/
 html {
     scroll-behavior: smooth;
-    scroll-padding-top: calc(var(--navbar-height) + 1rem);
-    color-scheme: dark;
 }
 
 body {
@@ -747,7 +745,7 @@ body.menu-open {
 .footer-inner {
     display: flex;
     align-items: center;
-    justify-content: space-between;
+    justify-content: center;
     gap: 1rem;
     flex-wrap: wrap;
     max-width: 1160px;
@@ -760,9 +758,7 @@ body.menu-open {
     margin: 0;
 }
 
-.back-to-top {
-    font-size: 0.85rem;
-}
+
 /*首页响应式*/
 @media (max-width: 959px) {
     .home-sidebar {

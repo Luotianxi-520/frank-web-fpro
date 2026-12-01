@@ -14,17 +14,17 @@
         <nav class="navbar">
             <div class="navbar-start">
                 <a class="navbar-brand" href="index.html">
-                    <img class="navbar-logo" src="assets/avatar-placeholder.svg" alt="" width="38" height="38">
+                    <img class="navbar-logo" src="assets\koyful.png" alt="" width="38" height="38">
                     <span class="navbar-title">Yekindar</span>
                 </a>
             </div>
             <div class="navbar-center">
                 <ul class="nav-list">
-                    <li><a class="nav-link is-active" href="index.html">首页</a></li>
-                    <li><a class="nav-link" href="about.html">关于我</a></li>
-                    <li><a class="nav-link" href="skills.html">技能</a></li>
-                    <li><a class="nav-link" href="portfolio.html">作品集</a></li>
-                    <li><a class="nav-link" href="contact.html">联系我</a></li>
+                    <li><a class="nav-link is-active" href="index.html">Home</a></li>
+                    <li><a class="nav-link" href="about.html">About Me</a></li>
+                    <li><a class="nav-link" href="skills.html">Skills</a></li>
+                    <li><a class="nav-link" href="portfolio.html">Portfolio</a></li>
+                    <li><a class="nav-link" href="contact.html">Contact</a></li>
                 </ul>
             </div>
             <div class="navbar-end">
@@ -38,131 +38,48 @@
 
         <nav class="mobile-menu" id="mobile-menu" hidden>
             <ul class="nav-list">
-                <li><a class="nav-link is-active" href="index.html">首页</a></li>
-                <li><a class="nav-link" href="about.html">关于我</a></li>
-                <li><a class="nav-link" href="skills.html">技能</a></li>
-                <li><a class="nav-link" href="portfolio.html">作品集</a></li>
-                <li><a class="nav-link" href="contact.html">联系我</a></li>
+                <li><a class="nav-link is-active" href="index.html">Home</a></li>
+                <li><a class="nav-link" href="about.html">About Me</a></li>
+                <li><a class="nav-link" href="skills.html">Skills</a></li>
+                <li><a class="nav-link" href="portfolio.html">Portfolio</a></li>
+                <li><a class="nav-link" href="contact.html">Contact</a></li>
             </ul>
         </nav>
     </header>
 
     <main id="main">
         <section class="page-showcase">
-            <div class="page-showcase-mask" style="background-image: url('assets/page-header-placeholder.svg');"></div>
+            <div class="page-showcase-mask" style="background-image: url('assets/background.png');"></div>
             <div class="page-showcase-content">
                 <p class="page-showcase-kicker">PORTFOLIO</p>
-                <h1 id="page-title">作品集</h1>
-                <p>课程练习与个人项目,包含用途、技术与我的贡献</p>
+                <h1 id="page-title">Portfolio</h1>
+                <p>Course exercises and personal projects, including purposes, technologies, and my contributions</p>
             </div>
         </section>
 
         <div class="container container-narrow page-content">
             <section class="card content-card">
-                <h2 id="projects-title">项目列表</h2>
-                <p class="lead">下面的项目数据写在 JavaScript 数组里,由脚本创建元素后插入页面;筛选按钮通过 <code>data-filter</code> 控制显示范围.</p>
+                <h2 id="projects-title">Project List</h2>
 
                 <div class="filter-bar">
-                    <button class="filter-button is-active" type="button" data-filter="all">全部</button>
-                    <button class="filter-button" type="button" data-filter="course">课程练习</button>
-                    <button class="filter-button" type="button" data-filter="personal">个人项目</button>
+                    <button class="filter-button is-active" type="button" data-filter="all">All</button>
+                    <button class="filter-button" type="button" data-filter="course">Course Exercises</button>
+                    <button class="filter-button" type="button" data-filter="personal">Personal Projects</button>
                 </div>
-                <p class="result-count" id="result-count">显示 6 个项目</p>
+                <p class="result-count" id="result-count">Showing 3 projects</p>
 
                 <!-- 临时静态卡:06 章删除,改为 JS 渲染 -->
                 <div id="project-list" class="work-list">
-                    <article class="work-card" id="project-1">
-                        <figure class="work-figure">
-                            <img src="assets/project-1-placeholder.svg" alt="项目一截图占位" width="1200" height="800">
-                            <figcaption>项目一截图占位(提交时替换为真实截图)</figcaption>
-                        </figure>
-                        <div class="work-body">
-                            <div class="work-heading">
-                                <h3>游戏主题页</h3>
-                                <span class="work-badge">课程练习</span>
-                            </div>
-                            <dl class="work-meta">
-                                <div>
-                                    <dt>用途</dt>
-                                    <dd>用一页介绍喜欢的游戏,练习多图排版.</dd>
-                                </div>
-                                <div>
-                                    <dt>技术</dt>
-                                    <dd>HTML5 / CSS3 / Flexbox</dd>
-                                </div>
-                                <div>
-                                    <dt>我的贡献</dt>
-                                    <dd>独立完成页面结构、样式与移动端适配.</dd>
-                                </div>
-                            </dl>
-                            <div class="work-actions">
-                                <button class="work-toggle" type="button">查看详情</button>
-                            </div>
-                            <div class="work-details" id="project-1-details" hidden>
-                                <h4>项目细节</h4>
-                                <ul class="detail-list">
-                                    <li>用 flex-wrap 完成多图排版,窄屏自动换行.</li>
-                                    <li>视频与音频都使用原生 controls,并检查资源路径.</li>
-                                </ul>
-                            </div>
-                        </div>
-                    </article>
+                    
                 </div>
-                <noscript>
-                    <p>项目列表由 JavaScript 渲染,请启用 JavaScript 后查看.</p>
-                </noscript>
             </section>
         </div>
     </main>
 
-
-
-    <aside class="home-sidebar">
-        <section class="card profile-card">
-            <img class="profile-avatar" src="assets/avatar-placeholder.svg" alt="" width="128" height="128">
-            <h2 class="profile-name">Yekindar</h2>
-            <p class="profile-bio">网络工程专业学生 · Web 开发学习中</p>
-            <dl class="profile-stats">
-                <div>
-                    <dt>项目</dt>
-                    <dd>6</dd>
-                </div>
-                <div>
-                    <dt>页面</dt>
-                    <dd>5</dd>
-                </div>
-                <div>
-                    <dt>交互</dt>
-                    <dd>4</dd>
-                </div>
-            </dl>
-            <div class="social-links">
-                <a class="social-link" href="#" title="GitHub(占位)">
-                    <img class="social-icon" src="assets/github.png" alt="" width="22" height="22">
-                </a>
-                <a class="social-link" href="mailto:you@example.com" title="邮件(占位)">
-                    <img class="social-icon" src="assets/github.png" alt="" width="22" height="22">
-                </a>
-            </div>
-        </section>
-
-        <nav class="card quick-nav">
-            <h2>快速导航</h2>
-            <ul>
-                <li><a href="about.html">关于我</a></li>
-                <li><a href="skills.html">技能</a></li>
-                <li><a href="portfolio.html">作品集</a></li>
-                <li><a href="contact.html">联系我</a></li>
-            </ul>
-        </nav>
-    </aside>
-    </div>
-
-
     <footer class="site-footer">
         <div class="footer-inner">
-            <p>© <span id="year">2026</span> 你的名字</p>
-            <a href="#top">回到顶部 ↑</a>
+            <p>© <span id="year">2026</span> Yekindar</p>
+            <a href="#top">Back to top ↑</a>
         </div>
     </footer>
 

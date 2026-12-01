@@ -12,18 +12,18 @@
         <nav class="navbar">
             <div class="navbar-start">
                 <a class="navbar-brand" href="index.html">
-                    <img class="navbar-logo" src="assets/avatar-placeholder.svg"
+                    <img class="navbar-logo" src="assets\koyful.png"
                          alt="" width="38" height="38">
                     <span class="navbar-title">Yekindar</span>
                 </a>
             </div>
             <div class="navbar-center">
                 <ul class="nav-list">
-                    <li><a class="nav-link is-active" href="index.html">首页</a></li>
-                    <li><a class="nav-link" href="about.html">关于我</a></li>
-                    <li><a class="nav-link" href="skills.html">技能</a></li>
-                    <li><a class="nav-link" href="portfolio.html">作品集</a></li>
-                    <li><a class="nav-link" href="contact.html">联系我</a></li>
+                    <li><a class="nav-link is-active" href="index.html">Home</a></li>
+                    <li><a class="nav-link" href="about.html">About Me</a></li>
+                    <li><a class="nav-link" href="skills.html">Skills</a></li>
+                    <li><a class="nav-link" href="portfolio.html">Portfolio</a></li>
+                    <li><a class="nav-link" href="contact.html">Contact</a></li>
                 </ul>
             </div>
             <div class="navbar-end">
@@ -37,25 +37,25 @@
 
         <nav class="mobile-menu" id="mobile-menu" hidden>
             <ul class="nav-list">
-                <li><a class="nav-link is-active" href="index.html">首页</a></li>
-                <li><a class="nav-link" href="about.html">关于我</a></li>
-                <li><a class="nav-link" href="skills.html">技能</a></li>
-                <li><a class="nav-link" href="portfolio.html">作品集</a></li>
-                <li><a class="nav-link" href="contact.html">联系我</a></li>
+                <li><a class="nav-link is-active" href="index.html">Home</a></li>
+                <li><a class="nav-link" href="about.html">About Me</a></li>
+                <li><a class="nav-link" href="skills.html">Skills</a></li>
+                <li><a class="nav-link" href="portfolio.html">Portfolio</a></li>
+                <li><a class="nav-link" href="contact.html">Contact</a></li>
             </ul>
         </nav>
     </header>
 
     <main>
         <section class="showcase">
-    <div class="showcase-mask" style="background-image: url('assets/showcase-placeholder.svg');"></div>
+    <div class="showcase-mask" style="background-image: url('assets/background.png');"></div>
     <div class="showcase-content">
-        <img class="showcase-avatar" src="assets/avatar-placeholder.svg"
-             alt="我的头像" width="240" height="240">
+        <img class="showcase-avatar" src="assets\koyful.png"
+             alt="My Avatar" width="240" height="240">
         <h1 id="showcase-title">Yekindar</h1>
         <p class="showcase-tagline">NCHU-Network Engineering Student</p>
     </div>
-    <a class="showcase-scroll" href="#intro" title="向下滚动">
+    <a class="showcase-scroll" href="#intro" title="Scroll to Intro">
         <span class="showcase-scroll-text">↓↓</span>
     </a>
     </section>
@@ -65,72 +65,56 @@
     <div class="home-main">
         <section class="card intro-card" id="intro">
             <p class="eyebrow">NCHU-Network Engineering Student</p>
-            <h2>你好,我是Yekindar</h2>
-            <p>我是南昌航空大学24级网络工程专业学生</p>
-            <p>本站用于展示我的课程项目、技能和学习进度,也是我将来申请实习时的个人作品集入口.</p>
-            <p><a class="text-link" href="about.html">了解更多关于我 →</a></p>
+            <h2>Hello, I'm Yekindar</h2>
+            <p>I am a student majoring in Network Engineering at Nanchang Hangkong University, Class of 2024.</p>
+            <p>This site is used to showcase my course projects, skills, and learning progress, and also serves as my personal portfolio when applying for internships.</p>
+            <p><a class="text-link" href="about.html">Learn more about me →</a></p>
         </section>
 
         <section class="card">
             <div class="section-heading">
-                <h2 id="featured-title">精选项目</h2>
-                <a class="text-link" href="portfolio.html">查看全部 →</a>
+                <h2 id="featured-title">Featured Projects</h2>
+                <a class="text-link" href="portfolio.html">View All →</a>
             </div>
-            <div class="project-panel" id="home-projects">
-    <!-- 临时静态卡:06 章删除,改为 JS 渲染 -->
-    <a class="project-card" href="portfolio.html#project-1">
-        <img class="project-icon" src="assets/project-1-placeholder.svg"
-             alt="" width="40" height="40">
-        <span class="project-name">游戏主题页</span>
-        <span class="project-desc">多图排版与媒体嵌入</span>
-    </a>
-    <a class="project-card" href="portfolio.html#project-2">
-        <img class="project-icon" src="assets/project-2-placeholder.svg"
-             alt="" width="40" height="40">
-        <span class="project-name">校园色彩卡片</span>
-        <span class="project-desc">CSS Grid 与配色练习</span>
-    </a>
-            </div>
-            <noscript><p>启用 JavaScript 后显示项目卡片.</p></noscript>
+            <div class="project-panel" id="home-projects"></div>
         </section>
 
         <section class="card">
-            <h2 id="site-title">关于本站</h2>
-            <p>视觉风格参考 246859.github.io 的首页:固定毛玻璃导航、全屏 Showcase、深色项目卡片与暗色画布.</p>
-            <p>照片/截图在构建阶段使用自绘 SVG 占位,图标使用 PNG 占位;正式提交时替换为我自己的素材,并在 README 中注明来源.</p>
+            <h2 id="site-title">About This Site</h2>
+            <p>This is the final project for my web/mobile app development course.</p>
+            <p>It will be used to showcase my other works and skills in the future.</p>
         </section>
     </div>
 
     <aside class="home-sidebar">
         <section class="card profile-card">
-            <img class="profile-avatar" src="assets/avatar-placeholder.svg"
+            <img class="profile-avatar" src="assets\koyful.png"
                  alt="" width="128" height="128">
             <h2 class="profile-name">Yekindar</h2>
-            <p class="profile-bio">网络工程专业学生 · Web 开发学习中</p>
+            <p class="profile-bio">Network Engineering Student · Learning Web Development</p>
             <dl class="profile-stats">
-                <div><dt>项目</dt><dd>6</dd></div>
-                <div><dt>页面</dt><dd>5</dd></div>
-                <div><dt>交互</dt><dd>4</dd></div>
+                <div><dt>Projects</dt><dd>3</dd></div>
+                <div><dt>Pages</dt><dd>5</dd></div>
             </dl>
             <div class="social-links">
-                <a class="social-link" href="#" title="GitHub(占位)">
+                <a class="social-link" href="https://github.com/Luotianxi-520" title="GitHub">
                     <img class="social-icon" src="assets/github.png"
                          alt="" width="22" height="22">
                 </a>
-                <a class="social-link" href="mailto:you@example.com" title="邮件(占位)">
-                    <img class="social-icon" src="assets/github.png"
+                <a class="social-link" href="mailto:13044932445@163.com" title="Email">
+                    <img class="social-icon" src="assets/email.png"
                          alt="" width="22" height="22">
                 </a>
             </div>
         </section>
 
         <nav class="card quick-nav">
-            <h2>快速导航</h2>
+            <h2>Quick Navigation</h2>
             <ul>
-                <li><a href="about.html">关于我</a></li>
-                <li><a href="skills.html">技能</a></li>
-                <li><a href="portfolio.html">作品集</a></li>
-                <li><a href="contact.html">联系我</a></li>
+                <li><a href="about.html">About Me</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="contact.html">Contact Me</a></li>
             </ul>
         </nav>
     </aside>
@@ -139,8 +123,8 @@
 
     <footer class="site-footer">
         <div class="footer-inner">
-            <p>© <span id="year">2026</span> 你的名字</p>
-            <a href="#top">回到顶部 ↑</a>
+            <p>© <span id="year">2026</span> Yekindar</p>
+            <a href="#top">Back to Top ↑</a>
         </div>
     </footer>
 

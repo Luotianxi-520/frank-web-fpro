@@ -14,17 +14,17 @@
         <nav class="navbar">
             <div class="navbar-start">
                 <a class="navbar-brand" href="index.html">
-                    <img class="navbar-logo" src="assets/avatar-placeholder.svg" alt="" width="38" height="38">
+                    <img class="navbar-logo" src="assets\koyful.png" alt="" width="38" height="38">
                     <span class="navbar-title">Yekindar</span>
                 </a>
             </div>
             <div class="navbar-center">
                 <ul class="nav-list">
-                    <li><a class="nav-link is-active" href="index.html">首页</a></li>
-                    <li><a class="nav-link" href="about.html">关于我</a></li>
-                    <li><a class="nav-link" href="skills.html">技能</a></li>
-                    <li><a class="nav-link" href="portfolio.html">作品集</a></li>
-                    <li><a class="nav-link" href="contact.html">联系我</a></li>
+                    <li><a class="nav-link is-active" href="index.html">Home</a></li>
+                    <li><a class="nav-link" href="about.html">About</a></li>
+                    <li><a class="nav-link" href="skills.html">Skills</a></li>
+                    <li><a class="nav-link" href="portfolio.html">Portfolio</a></li>
+                    <li><a class="nav-link" href="contact.html">Contact</a></li>
                 </ul>
             </div>
             <div class="navbar-end">
@@ -38,78 +38,77 @@
 
         <nav class="mobile-menu" id="mobile-menu" hidden>
             <ul class="nav-list">
-                <li><a class="nav-link is-active" href="index.html">首页</a></li>
-                <li><a class="nav-link" href="about.html">关于我</a></li>
-                <li><a class="nav-link" href="skills.html">技能</a></li>
-                <li><a class="nav-link" href="portfolio.html">作品集</a></li>
-                <li><a class="nav-link" href="contact.html">联系我</a></li>
+                <li><a class="nav-link is-active" href="index.html">Home</a></li>
+                <li><a class="nav-link" href="about.html">About</a></li>
+                <li><a class="nav-link" href="skills.html">Skills</a></li>
+                <li><a class="nav-link" href="portfolio.html">Portfolio</a></li>
+                <li><a class="nav-link" href="contact.html">Contact</a></li>
             </ul>
         </nav>
     </header>
 
     <main id="main">
         <section class="page-showcase">
-            <div class="page-showcase-mask" style="background-image: url('assets/page-header-placeholder.svg');"></div>
+            <div class="page-showcase-mask" style="background-image: url('assets/background.png');"></div>
             <div class="page-showcase-content">
                 <p class="page-showcase-kicker">CONTACT</p>
-                <h1 id="page-title">联系我</h1>
-                <p>欢迎交流课程项目、学习方法和实习机会</p>
+                <h1 id="page-title">Contact Me</h1>
+                <p>Welcome to communication courses, programs, learning methods and internship opportunities.</p>
             </div>
         </section>
 
         <div class="container container-narrow page-content">
             <section class="card content-card">
-                <h2 id="contact-title">联系方式</h2>
-                <p>下面都是占位信息.正式提交时换成你愿意公开的联系方式;不要写家庭住址、身份证号或个人电话.</p>
+                <h2 id="contact-title">Contact Information</h2>
                 <ul class="contact-list">
                     <li>
                         <span class="contact-label">Email</span>
-                        <a href="mailto:you@example.com">you@example.com(占位)</a>
+                        <a href="mailto:13044932445@163.com">13044932445@163.com</a>
                     </li>
                     <li>
                         <span class="contact-label">GitHub</span>
-                        <a href="#">github.com/your-username(占位)</a>
+                        <a href="https://github.com/Luotianxi-520">github.com/Luotianxi-520</a>
                     </li>
                     <li>
-                        <span class="contact-label">所在地</span>
-                        <span>你的城市(占位)</span>
+                        <span class="contact-label">Location</span>
+                        <span>Nanchang</span>
                     </li>
                     <li>
-                        <span class="contact-label">可联系时间</span>
-                        <span>工作日 18:00 后(占位)</span>
+                        <span class="contact-label">Available Contact Time</span>
+                        <span>Every time when I am available</span>
                     </li>
                 </ul>
             </section>
 
             <section class="card content-card">
-                <h2 id="form-title">给我留言</h2>
-                <p class="demo-note">演示表单:本页不会发送任何数据.提交只会触发 JavaScript 校验,并在页面上显示结果.</p>
+                <h2 id="form-title">Leave a Message</h2>
+                <p class="demo-note">Demo Form: This page will not send any data. Submitting will only trigger JavaScript validation and display results on the page.</p>
 
                 <form id="contact-form" class="contact-form" novalidate>
                     <div class="form-field">
-                        <label for="name">姓名 <span class="required">*</span></label>
+                        <label for="name">Name <span class="required">*</span></label>
                         <input type="text" id="name" name="name" autocomplete="name" required>
                         <span class="field-error" id="name-error"></span>
                     </div>
 
                     <div class="form-field">
-                        <label for="email">邮箱 <span class="required">*</span></label>
+                        <label for="email">Email <span class="required">*</span></label>
                         <input type="email" id="email" name="email" inputmode="email" autocomplete="email" required>
                         <span class="field-error" id="email-error"></span>
                     </div>
 
                     <div class="form-field">
-                        <label for="message">留言 <span class="required">*</span></label>
+                        <label for="message">Message <span class="required">*</span></label>
                         <textarea id="message" name="message" rows="6" required
-                            placeholder="至少写 10 个字符(占位提示)"></textarea>
+                            placeholder="Please write at least 10 characters (placeholder hint)"></textarea>
                         <span class="field-error" id="message-error"></span>
                     </div>
 
                     <p class="form-status" id="form-status"></p>
 
                     <div class="form-actions">
-                        <button class="button-primary" type="submit">提交(演示)</button>
-                        <button class="button-secondary" type="reset">重置</button>
+                        <button class="button-primary" type="submit">Submit (Demo)</button>
+                        <button class="button-secondary" type="reset">Reset</button>
                     </div>
                 </form>
             </section>
@@ -118,52 +117,10 @@
 
 
 
-    <aside class="home-sidebar">
-        <section class="card profile-card">
-            <img class="profile-avatar" src="assets/avatar-placeholder.svg" alt="" width="128" height="128">
-            <h2 class="profile-name">Yekindar</h2>
-            <p class="profile-bio">网络工程专业学生 · Web 开发学习中</p>
-            <dl class="profile-stats">
-                <div>
-                    <dt>项目</dt>
-                    <dd>6</dd>
-                </div>
-                <div>
-                    <dt>页面</dt>
-                    <dd>5</dd>
-                </div>
-                <div>
-                    <dt>交互</dt>
-                    <dd>4</dd>
-                </div>
-            </dl>
-            <div class="social-links">
-                <a class="social-link" href="#" title="GitHub(占位)">
-                    <img class="social-icon" src="assets/github.png" alt="" width="22" height="22">
-                </a>
-                <a class="social-link" href="mailto:you@example.com" title="邮件(占位)">
-                    <img class="social-icon" src="assets/github.png" alt="" width="22" height="22">
-                </a>
-            </div>
-        </section>
-
-        <nav class="card quick-nav">
-            <h2>快速导航</h2>
-            <ul>
-                <li><a href="about.html">关于我</a></li>
-                <li><a href="skills.html">技能</a></li>
-                <li><a href="portfolio.html">作品集</a></li>
-                <li><a href="contact.html">联系我</a></li>
-            </ul>
-        </nav>
-    </aside>
-    </div>
-
-
     <footer class="site-footer">
         <div class="footer-inner">
-            <p>© <span id="year">2026</span> 你的名字</p>
-            <a href="#top">回到顶部 ↑</a>
+            <p>© <span id="year">2026</span> Yekindar</p>
+            <a href="#top">Back to top ↑</a>
         </div>
     </footer>
 

@@ -14,17 +14,17 @@
         <nav class="navbar">
             <div class="navbar-start">
                 <a class="navbar-brand" href="index.html">
-                    <img class="navbar-logo" src="assets/avatar-placeholder.svg" alt="" width="38" height="38">
+                    <img class="navbar-logo" src="assets\koyful.png" alt="" width="38" height="38">
                     <span class="navbar-title">Yekindar</span>
                 </a>
             </div>
             <div class="navbar-center">
                 <ul class="nav-list">
-                    <li><a class="nav-link is-active" href="index.html">首页</a></li>
-                    <li><a class="nav-link" href="about.html">关于我</a></li>
-                    <li><a class="nav-link" href="skills.html">技能</a></li>
-                    <li><a class="nav-link" href="portfolio.html">作品集</a></li>
-                    <li><a class="nav-link" href="contact.html">联系我</a></li>
+                    <li><a class="nav-link is-active" href="index.html">Home</a></li>
+                    <li><a class="nav-link" href="about.html">About Me</a></li>
+                    <li><a class="nav-link" href="skills.html">Skills</a></li>
+                    <li><a class="nav-link" href="portfolio.html">Portfolio</a></li>
+                    <li><a class="nav-link" href="contact.html">Contact</a></li>
                 </ul>
             </div>
             <div class="navbar-end">
@@ -38,130 +38,42 @@
 
         <nav class="mobile-menu" id="mobile-menu" hidden>
             <ul class="nav-list">
-                <li><a class="nav-link is-active" href="index.html">首页</a></li>
-                <li><a class="nav-link" href="about.html">关于我</a></li>
-                <li><a class="nav-link" href="skills.html">技能</a></li>
-                <li><a class="nav-link" href="portfolio.html">作品集</a></li>
-                <li><a class="nav-link" href="contact.html">联系我</a></li>
+                <li><a class="nav-link is-active" href="index.html">Home</a></li>
+                <li><a class="nav-link" href="about.html">About Me</a></li>
+                <li><a class="nav-link" href="skills.html">Skills</a></li>
+                <li><a class="nav-link" href="portfolio.html">Portfolio</a></li>
+                <li><a class="nav-link" href="contact.html">Contact</a></li>
             </ul>
         </nav>
     </header>
 
     <main id="main">
         <section class="page-showcase">
-            <div class="page-showcase-mask" style="background-image: url('assets/page-header-placeholder.svg');"></div>
+            <div class="page-showcase-mask" style="background-image: url('assets/background.png');"></div>
             <div class="page-showcase-content">
                 <p class="page-showcase-kicker">SKILLS</p>
-                <h1 id="page-title">技能</h1>
-                <p>实际练过的技术,以及各自的证据</p>
+                <h1 id="page-title">My Skills</h1>
             </div>
         </section>
 
         <div class="container container-narrow page-content">
             <section class="card content-card">
-                <h2 id="skills-title">技能概览</h2>
-                <p class="lead">下面只列我实际在课程练习和个人页面里用过的技术.不使用百分比条,只说明使用场景和对应证据.</p>
+                <h2 id="skills-title">Skills Overview</h2>
 
                 <!-- 临时静态数据:06 章删除,改为 JS 渲染 -->
                 <div id="skills-list" class="skills-list">
-                    <section class="skill-group">
-                        <h3>HTML / CSS</h3>
-                        <ul class="skill-items">
-                            <li class="skill-item">
-                                <div class="skill-info">
-                                    <span class="skill-name">语义化 HTML5</span>
-                                    <span class="skill-note">课程练习 / 独立完成</span>
-                                </div>
-                                <a class="skill-evidence" href="portfolio.html">查看证据</a>
-                            </li>
-                            <li class="skill-item">
-                                <div class="skill-info">
-                                    <span class="skill-name">Flexbox 与 CSS Grid</span>
-                                    <span class="skill-note">课程练习 / 独立完成</span>
-                                </div>
-                                <a class="skill-evidence" href="portfolio.html">查看证据</a>
-                            </li>
-                        </ul>
-                    </section>
-                    <section class="skill-group">
-                        <h3>JavaScript</h3>
-                        <ul class="skill-items">
-                            <li class="skill-item">
-                                <div class="skill-info">
-                                    <span class="skill-name">DOM 查询与创建元素</span>
-                                    <span class="skill-note">课程练习 / 独立完成</span>
-                                </div>
-                                <a class="skill-evidence" href="portfolio.html">查看证据</a>
-                            </li>
-                        </ul>
-                    </section>
+                    
                 </div>
-                <noscript>
-                    <p>技能列表由 JavaScript 渲染,请启用 JavaScript 后查看.</p>
-                </noscript>
-            </section>
-
-            <section class="card content-card">
-                <h2 id="learning-title">怎么证明这些技能</h2>
-                <p>技能不是写出来的,是做出来的.每一项都尽量指向一个可以打开、可以讲清楚的页面:</p>
-                <ul class="plain-list">
-                    <li>HTML / CSS:对应作品集里的响应式页面,现场可以解释布局选择.</li>
-                    <li>JavaScript:对应联系页的表单校验、作品集的筛选与数据渲染.</li>
-                    <li>工具:DevTools 检查布局、Console 查错、Network 确认资源加载.</li>
-                </ul>
-                <p class="muted">提交前删掉没有真实证据的条目,宁可少写,也不要写自己讲不清的内容.</p>
             </section>
         </div>
     </main>
 
 
 
-    <aside class="home-sidebar">
-        <section class="card profile-card">
-            <img class="profile-avatar" src="assets/avatar-placeholder.svg" alt="" width="128" height="128">
-            <h2 class="profile-name">Yekindar</h2>
-            <p class="profile-bio">网络工程专业学生 · Web 开发学习中</p>
-            <dl class="profile-stats">
-                <div>
-                    <dt>项目</dt>
-                    <dd>6</dd>
-                </div>
-                <div>
-                    <dt>页面</dt>
-                    <dd>5</dd>
-                </div>
-                <div>
-                    <dt>交互</dt>
-                    <dd>4</dd>
-                </div>
-            </dl>
-            <div class="social-links">
-                <a class="social-link" href="#" title="GitHub(占位)">
-                    <img class="social-icon" src="assets/github.png" alt="" width="22" height="22">
-                </a>
-                <a class="social-link" href="mailto:you@example.com" title="邮件(占位)">
-                    <img class="social-icon" src="assets/github.png" alt="" width="22" height="22">
-                </a>
-            </div>
-        </section>
-
-        <nav class="card quick-nav">
-            <h2>快速导航</h2>
-            <ul>
-                <li><a href="about.html">关于我</a></li>
-                <li><a href="skills.html">技能</a></li>
-                <li><a href="portfolio.html">作品集</a></li>
-                <li><a href="contact.html">联系我</a></li>
-            </ul>
-        </nav>
-    </aside>
-    </div>
-
-
     <footer class="site-footer">
         <div class="footer-inner">
-            <p>© <span id="year">2026</span> 你的名字</p>
-            <a href="#top">回到顶部 ↑</a>
+            <p>© <span id="year">2026</span> Yekindar</p>
+            <a href="#top">Back to top ↑</a>
         </div>
     </footer>
 

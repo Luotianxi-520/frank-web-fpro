@@ -502,29 +502,6 @@ function initContactForm() {
     });
 }
 
-const fields = {
-    name:    { input: byId("name"),    error: byId("name-error") },
-    email:   { input: byId("email"),   error: byId("email-error") },
-    message: { input: byId("message"), error: byId("message-error") }
-};
-
-const validators = {
-    name: function (value) {
-        // 具体规则见上面的完整代码
-        return "";
-    },
-    email: function (value) {
-        return "";
-    },
-    message: function (value) {
-        return "";
-    }
-};
-
-function setError(field, message) {
-    field.input.classList.toggle("is-invalid", Boolean(message));
-    field.error.textContent = message;
-}
 
 // 移动端菜单
 function initMobileMenu() {

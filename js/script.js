@@ -84,7 +84,7 @@ const SKILLS = [
             {
                 name: "Event Listening and Form Validation",
                 note: "Course Exercise / Complete Independently",
-                evidence: "contact.html"
+                evidence: "portfolio.html"
             }
         ]
     },
@@ -99,7 +99,7 @@ const SKILLS = [
             {
                 name: "Spring Boot Framework",
                 note: "Course Exercise / Complete Independently",
-                evidence: "contact.html"
+                evidence: "portfolio.html"
             }
         ]
     }

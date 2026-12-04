@@ -3,13 +3,13 @@ const PROJECTS = [
         id: 1,
         title: "Campus Task",
         category: "course",
-        short: "Software Engineering Lab Project",
-        purpose: "A campus errand task list tool.",
+        short: "软件工程实验课程项目",
+        purpose: "一个校园跑腿任务清单工具.",
         tech: ["Python"],
-        role: "Completed the backend development independently",
+        role: "独立完成后端开发",
         details: [
-            "Supports adding tasks, viewing the task list, and marking tasks as completed. Data is persisted to `tasks.json`.",
-            "Uses Python's `json` module to read and write JSON files, and the `datetime` module to handle dates.",
+            "支持添加任务、查看任务列表、将任务标记为完成;数据持久化到 tasks.json.",
+            "使用 Python 的 json 模块读写 JSON 文件,使用 datetime 模块处理日期.",
         ],
         featured: true,
         image: "assets/campustask.jpeg",
@@ -21,15 +21,15 @@ const PROJECTS = [
         id: 2,
         title: "Shoplite",
         category: "course",
-        short: "Software Testing Course Project",
-        purpose: "A small e-commerce website for the software testing course, including product listings, shopping cart, checkout payment, user center, and accompanying functional testing, UI consistency testing, Selenium automation testing, and security testing reports.",
+        short: "软件测试课程项目",
+        purpose: "为软件测试课程搭建的小型电商网站,包含商品列表、购物车、结算支付、用户中心,并配套功能测试、UI 一致性测试、Selenium 自动化测试与安全测试报告.",
         tech: ["HTML5", "CSS3", "Python", "Selenium"],
-        role: "I completed the full-stack development (frontend HTML/CSS, backend Python), as well as the writing of the test reports.",
+        role: "我完成了全栈开发(前端 HTML/CSS、后端 Python),并撰写了测试报告.",
         details: [
-            "Products: List, keyword search, category/price filtering, sorting, pagination, detail page.",
-            "Shopping Cart: Add/delete products, modify quantity, calculate total price.",
-            "Checkout: Delivery information validation, order confirmation, simulated payment (success/failure/cancellation), order history.",
-            "Users: Registration, login, personal center, profile editing."
+            "商品:列表、关键词搜索、分类/价格筛选、排序、分页、详情页.",
+            "购物车:添加/删除商品、修改数量、计算总价.",
+            "结算:收货信息校验、订单确认、模拟支付(成功/失败/取消)、订单历史.",
+            "用户:注册、登录、个人中心、资料编辑."
         ],
         featured: true,
         image: "assets/shoplite.png",
@@ -41,16 +41,16 @@ const PROJECTS = [
         id: 3,
         title: "Abyssgaming Mousepad Shop",
         category: "personal",
-        short: "A static page for a mousepad store",
-        purpose: "A mousepad store page built with a friend",
+        short: "鼠标垫商店静态页面",
+        purpose: "和朋友一起搭建的鼠标垫商店页面.",
         tech: ["HTML5"],
-        role: "I completed the basic UI design",
+        role: "我完成了基础 UI 设计",
         details: [
-            "Supports animated image switching and hover effects to display a magnifier.",
+            "支持图片切换动画,以及鼠标悬停放大镜效果.",
         ],
         featured: true,
         image: "assets/Mousepadshop.jpeg",
-        alt: "Project 3 Screenshot: Abyssgaming Mousepad Shop",
+        alt: "项目三截图:Abyssgaming Mousepad Shop",
         caption: "Abyssgaming Mousepad Shop",
         link: "https://github.com/Luotianxi-520/abyssgaming"
     }
@@ -62,13 +62,13 @@ const SKILLS = [
         category: "HTML / CSS",
         items: [
             {
-                name: "Semantic HTML5",
-                note: "Course Exercise / Complete Independently",
+                name: "语义化 HTML5",
+                note: "课程练习 / 独立完成",
                 evidence: "portfolio.html"
             },
             {
-                name: "Flexbox And CSS Grid",
-                note: "Course Exercise / Complete Independently",
+                name: "Flexbox 与 CSS Grid",
+                note: "课程练习 / 独立完成",
                 evidence: "portfolio.html"
             }
         ]
@@ -77,13 +77,13 @@ const SKILLS = [
         category: "JavaScript",
         items: [
             {
-                name: "DOM Query and Element Creation",
-                note: "Course Exercise / Complete Independently",
+                name: "DOM 查询与元素创建",
+                note: "课程练习 / 独立完成",
                 evidence: "portfolio.html"
             },
             {
-                name: "Event Listening and Form Validation",
-                note: "Course Exercise / Complete Independently",
+                name: "事件监听与表单校验",
+                note: "课程练习 / 独立完成",
                 evidence: "portfolio.html"
             }
         ]
@@ -92,13 +92,13 @@ const SKILLS = [
         category: "Java",
         items: [
             {
-                name: "Basic Syntax and Object-Oriented Programming",
-                note: "Course Exercise / Complete Independently",
+                name: "Java 基础语法与面向对象编程",
+                note: "课程练习 / 独立完成",
                 evidence: "portfolio.html"
             },
             {
-                name: "Spring Boot Framework",
-                note: "Course Exercise / Complete Independently",
+                name: "Spring Boot 框架",
+                note: "课程练习 / 独立完成",
                 evidence: "portfolio.html"
             }
         ]
@@ -106,8 +106,8 @@ const SKILLS = [
 ];
 
 const CATEGORY_LABELS = {
-    course: "Course Exercise",
-    personal: "Personal Project"
+    course: "课程练习",
+    personal: "个人项目"
 };
 
 
@@ -174,7 +174,7 @@ function initProjectFilter() {
     }
 
     if (count) {
-        count.textContent = "Display " + PROJECTS.length + " projects";
+        count.textContent = "共 " + PROJECTS.length + " 个项目";
     }
 
     buttons.forEach(function (button) {
@@ -196,7 +196,7 @@ function initProjectFilter() {
             renderProjectCards(container, visibleProjects, true);
 
             if (count) {
-                count.textContent = "Display " + visibleProjects.length + " projects";
+                count.textContent = "共 " + visibleProjects.length + " 个项目";
             }
         });
     });
@@ -242,10 +242,10 @@ function buildWorkCard(project) {
 
     const meta = document.createElement("dl");
     meta.className = "work-meta";
-    appendMetaRow(meta, "Purpose", project.purpose);
+    appendMetaRow(meta, "用途", project.purpose);
 
     const techRow = document.createElement("div");
-    const techTerm = createElement("dt", "", "Skills");
+    const techTerm = createElement("dt", "", "技术");
     const techDetail = document.createElement("dd");
     const tagList = createElement("ul", "tag-list");
 
@@ -257,10 +257,10 @@ function buildWorkCard(project) {
     techRow.append(techTerm, techDetail);
     meta.appendChild(techRow);
 
-    appendMetaRow(meta, "Contribution", project.role);
+    appendMetaRow(meta, "我的贡献", project.role);
 
     const actions = createElement("div", "work-actions");
-    const toggle = createElement("button", "work-toggle", "View Details");
+    const toggle = createElement("button", "work-toggle", "查看详情");
     const detailsId = "project-" + project.id + "-details";
 
     toggle.type = "button";
@@ -268,7 +268,7 @@ function buildWorkCard(project) {
     const details = createElement("div", "work-details");
     details.id = detailsId;
     details.hidden = true;
-    details.appendChild(createElement("h4", "", "Project Details"));
+    details.appendChild(createElement("h4", "", "项目细节"));
 
     const detailList = createElement("ul", "detail-list");
     const detailItems = project.details || [];
@@ -283,7 +283,7 @@ function buildWorkCard(project) {
         const nextExpanded = !toggle.classList.contains("is-open");
 
         toggle.classList.toggle("is-open", nextExpanded);
-        toggle.textContent = nextExpanded ? "Collapse Details" : "View Details";
+        toggle.textContent = nextExpanded ? "收起详情" : "查看详情";
         details.hidden = !nextExpanded;
     });
 
@@ -291,12 +291,12 @@ function buildWorkCard(project) {
     body.append(heading, meta, actions, details);
 
     if (project.link) {
-        const link = createElement("a", "work-link", "Open Project →");
+        const link = createElement("a", "work-link", "打开项目 →");
         link.href = project.link;
         body.appendChild(link);
     } else {
         body.appendChild(
-            createElement("p", "work-note", "Project Link:")
+            createElement("p", "work-note", "项目链接:")
         );
     }
 
@@ -331,7 +331,7 @@ function renderSkills() {
             listItem.appendChild(info);
 
             if (item.evidence) {
-                const evidence = createElement("a", "skill-evidence", "View the evidence");
+                const evidence = createElement("a", "skill-evidence", "查看证据");
                 evidence.href = item.evidence;
                 listItem.appendChild(evidence);
             }
@@ -402,11 +402,11 @@ function initContactForm() {
             const trimmed = value.trim();
 
             if (trimmed === "") {
-                return "Please fill in your name.";
+                return "请填写姓名.";
             }
 
             if (trimmed.length < 2) {
-                return "Name must be at least 2 characters long.";
+                return "姓名至少需要 2 个字符.";
             }
 
             return "";
@@ -415,11 +415,11 @@ function initContactForm() {
             const trimmed = value.trim();
 
             if (trimmed === "") {
-                return "Please fill in your email.";
+                return "请填写邮箱.";
             }
 
             if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(trimmed)) {
-                return "Please enter a valid email address, e.g., name@example.com.";
+                return "请输入有效的邮箱地址,例如 name@example.com.";
             }
 
             return "";
@@ -428,11 +428,11 @@ function initContactForm() {
             const trimmed = value.trim();
 
             if (trimmed === "") {
-                return "Please fill in your message.";
+                return "请填写留言.";
             }
 
             if (trimmed.length < 10) {
-                return "Message must be at least 10 characters long.";
+                return "留言至少需要 10 个字符.";
             }
 
             return "";
@@ -466,13 +466,13 @@ function initContactForm() {
         });
 
         if (firstInvalid) {
-            status.textContent = "Please correct the highlighted fields before submitting.";
+            status.textContent = "请先修正标红的字段再提交.";
             status.className = "form-status is-error";
             firstInvalid.focus();
             return;
         }
 
-        status.textContent = "Validation passed. This is a demo form, no data will be sent to any server.";
+        status.textContent = "校验通过.这是演示表单,不会向任何服务器发送数据.";
         status.className = "form-status is-success";
     });
 

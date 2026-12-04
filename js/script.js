@@ -82,9 +82,9 @@ const SKILLS = [
                 evidence: "portfolio.html"
             },
             {
-                name: "事件监听与表单校验",
-                note: "课程练习 / 独立完成",
-                evidence: "portfolio.html"
+                name: "Event Listening and Form Validation",
+                note: "Course Exercise / Complete Independently",
+                evidence: "contact.html"
             }
         ]
     },
@@ -97,9 +97,9 @@ const SKILLS = [
                 evidence: "portfolio.html"
             },
             {
-                name: "Spring Boot 框架",
-                note: "课程练习 / 独立完成",
-                evidence: "portfolio.html"
+                name: "Spring Boot Framework",
+                note: "Course Exercise / Complete Independently",
+                evidence: "contact.html"
             }
         ]
     }
